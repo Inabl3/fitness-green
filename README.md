@@ -1,6 +1,6 @@
 # Fitness Green
 
-Application de sport et de nutrition avec un personnage 3D : journal des repas, besoins du jour, séances guidées, carte des muscles, IMC et poids.
+Application de nutrition et de sport : journal des repas, scan de codes-barres, recettes, objectifs, courbes, poids, mensurations et séances guidées. Thème clair ou sombre, en vert ou en rose.
 
 ## Mettre en ligne
 
@@ -14,8 +14,14 @@ Dans le dépôt : **Settings**, **Pages**, **Deploy from a branch**, branche `ma
 
 ## Données
 
-Tout reste sur l'appareil, rien n'est envoyé. Dans Profil, « Sauvegarder » crée un fichier à garder, et « Reprendre une sauvegarde » le recharge.
+Le journal reste sur l'appareil. Dans Profil, « Sauvegarder » crée un fichier à garder, « Restaurer » le recharge, et « Exporter pour un tableur » crée un fichier CSV.
+
+Le scan et la recherche de produits du commerce envoient seulement le code-barres ou les mots cherchés à Open Food Facts. L'image de la caméra reste sur l'appareil.
 
 ## Crédits
 
-Personnage : [HumanForge](https://github.com/abdulrehman043/humanforge) (MIT), données MakeHuman (CC0). Rendu : three.js (MIT). Police : Archivo (OFL). Les licences sont dans `vendor/`.
+- Produits du commerce : [Open Food Facts](https://fr.openfoodfacts.org), licence ODbL.
+- Lecture des codes-barres : barcode-detector et zxing-wasm (MIT).
+- Police : Geist (OFL).
+
+Les licences sont dans `vendor/`.
