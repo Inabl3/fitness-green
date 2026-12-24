@@ -32,11 +32,11 @@ Ce sont des moyennes, pas un avis médical.
 
 ## Pas du téléphone
 
-Une page web n'a pas accès à l'app Santé. Un raccourci iPhone copie le nombre de pas du jour, et le bouton « Coller mes pas » le reprend. Les étapes sont dans l'application, à la ligne « Pas ».
+Une page web n'a pas accès à l'app Santé. Un raccourci iPhone copie le nombre de pas du jour, et le bouton « Coller mes pas » le reprend. Si l'iPhone refuse, le nombre se colle aussi dans le champ, à la main. Les étapes sont dans l'application, à la ligne « Pas ».
 
 ## Compte Google
 
-Facultatif. Le journal est copié dans l'espace privé de l'application sur Google Drive (`drive.appdata`), pour le retrouver sur un autre appareil. Il faut un identifiant client OAuth de type « Application Web », avec l'adresse du site comme URI de redirection. Il se colle dans Profil, ou dans la constante `GID` de `index.html`. Cet identifiant est public. Le code secret du client ne sert pas et ne doit jamais être mis ici.
+Facultatif. Le journal est copié dans l'espace privé de l'application sur Google Drive (`drive.appdata`), pour le retrouver sur un autre appareil. Il faut un identifiant client OAuth de type « Application Web », avec l'adresse du site comme URI de redirection. Il va dans la constante `GID` de `index.html`. Cet identifiant est public. Le code secret du client ne sert pas et ne doit jamais être mis ici.
 
 L'accès dure une heure, sans serveur : pendant ce temps la copie est automatique, ensuite il faut toucher « Synchroniser ». La clé Claude n'est jamais copiée.
 

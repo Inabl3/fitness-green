@@ -1,5 +1,5 @@
 /* Hors connexion : la page se met à jour dès qu'il y a du réseau, la police et le lecteur de code-barres restent en cache. */
-const V='fg-7',BASE=['./','./index.html','./manifest.webmanifest','./vendor/geist.woff2','./vendor/scan.js','./vendor/zxing_reader.wasm','./icons/logo-192.png'];
+const V='fg-8',BASE=['./','./index.html','./manifest.webmanifest','./vendor/geist.woff2','./vendor/scan.js','./vendor/zxing_reader.wasm','./icons/logo-192.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(BASE)).then(()=>skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('fg-')&&x!==V).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 const garde=(q,r)=>{if(r.ok&&r.status===200){const c=r.clone();caches.open(V).then(x=>x.put(q,c))}return r};
