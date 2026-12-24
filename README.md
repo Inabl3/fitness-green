@@ -25,6 +25,7 @@ Le scan et la recherche de produits du commerce envoient seulement le code-barre
 - Sport : Compendium 2024 des activités physiques, moins ce que la personne aurait dépensé sans bouger.
 - Pas : 100 pas par minute pour une marche à 3 MET (Tudor-Locke), seulement au-delà des pas déjà compris dans la journée.
 - Objectifs : l'écart de calories et les protéines s'appuient sur Murphy et Koehler (déficit et muscle, 2021), Morton (protéines, 2018), Iraki (prise de muscle, 2019), ACSM (nutrition et performance, 2016) et l'OMS (activité physique, 2020). Les réglages retenus sont des choix prudents de l'application.
+- Vitamines et minéraux : références de l'Anses (2021) selon l'âge et le sexe. Fibres : EFSA (2017). Sucres, graisses saturées et oméga-3 : Anses. Sel : OMS. Un total marqué « ≥ » est incomplet, car un aliment n'a pas la valeur.
 - Aliments : table Ciqual 2025 de l'Anses. Les rares aliments absents de la table sont marqués « estimation ».
 
 Ce sont des moyennes, pas un avis médical.
